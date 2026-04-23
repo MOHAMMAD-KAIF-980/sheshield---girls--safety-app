@@ -1,0 +1,8 @@
+{
+  "name": "SheShield - Girls' Safety App",
+  "description": "A high-performance safety platform for girls and women, providing instant SOS alerts, encrypted location tracking, and community-driven safety updates.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
